@@ -1,0 +1,61 @@
+# Python
+
+__pycache__/ 
+*.py[cod] 
+*.pyc 
+*.pyo 
+*.pyd 
+.Python 
+env/ 
+venv/ 
+.env 
+.venv/ 
+*.egg-info/ 
+dist/ 
+build/ 
+eggs/ 
+parts/ 
+var/ 
+sdist/ 
+develop-eggs/ 
+.installed.cfg 
+*.egg
+
+# Virtual environment (uv-specific)
+
+.uv/ 
+uv.lock
+
+# OS generated files
+
+.DS_Store 
+Thumbs.db
+
+# IDEs and Editors
+
+.vscode/ 
+.idea/ 
+*.sublime-project 
+*.sublime-workspace
+
+# Build and packaging
+
+*.log 
+*.pot 
+*.mo 
+*.zip 
+*.tar.gz
+
+# Docker
+
+Dockerfile 
+*.dockerignore
+
+# Git
+
+.git 
+.gitmodules
+
+# Project-specific
+
+*.csv
